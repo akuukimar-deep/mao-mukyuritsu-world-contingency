@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the bilingual research note identified below."
+title: "魔王・無窮律・世界偶然理論 / Maō, Mukyūritsu and the Theory of World Contingency"
+authors:
+  - family-names: "いわもと"
+    given-names: "たいき"
+version: "1.0"
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  title: "魔王・無窮律・世界偶然理論 / Maō, Mukyūritsu and the Theory of World Contingency"
+  authors:
+    - family-names: "いわもと"
+      given-names: "たいき"
+  year: 2026
+  version: "1.0"
+  license: CC-BY-4.0
