@@ -6413,7 +6413,7 @@ E_n=\{e_1,e_2,\ldots,e_m\}
 これらすべてについて共通構造を調べます。
 
 ```math
-\boxed{ D_n= \left\{ \Gamma(e_i,e_j,e_k) \mid 1\leq i<j<k\leq m \right\} }
+\boxed{ D_n= \left\{ \Gamma(e_i,e_j,e_k) \mid 1\leq i \lt j \lt k\leq m \right\} }
 ```
 
 ただし、重複した出来事や、共通する操作が存在しない組み合わせは除外します。
@@ -6494,11 +6494,11 @@ $`H`$ は反復階層を生成する操作です。
 法則 $`f`$ を3回実行し、そのまとまりを新しい観察対象として記録する操作を $`V`$ とします。
 
 ```math
-\boxed{V(f)=\operatorname{Group}(f^{\circ3})}
+\boxed{V(f)=\mathrm{Group}(f^{\circ3})}
 ```
 
 ここで、  
-$`\operatorname{Group}`$ は実際に完了した操作を一つの構造として記録する関数です。
+$`\mathrm{Group}`$ は実際に完了した操作を一つの構造として記録する関数です。
 
 ```math
 F_0
@@ -6618,7 +6618,7 @@ F_3=V(F_2)
 このモデルは、結局のところ、
 
 ```math
-F_k=\operatorname{Group} \bigl(F_{k-1}^{\circ3}\bigr)
+F_k=\mathrm{Group} \bigl(F_{k-1}^{\circ3}\bigr)
 ```
 
 という固定された再帰構造です。
@@ -6698,7 +6698,7 @@ $`G_1,G_2,G_3,\ldots`$ を個別にプログラムへ登録する必要がない
 実際に発生した生成操作の履歴を $`E_k`$ とします。
 
 ```math
-\boxed{ G_{k+1}=\operatorname{Gen}(G_k^{\circ3}) }
+\boxed{ G_{k+1}=\mathrm{Gen}(G_k^{\circ3}) }
 ```
 
 ただし、この生成が起こるのは、異なる3つの $`G_k`$ の実行記録がそろったときだけです。
@@ -7187,7 +7187,7 @@ $`y`$  │  操作の結果
 同じ種類の関係が3回成立した場合、新しい関係を生成します。
 
 ```math
-\boxed{E=\operatorname{Group}(e_1,e_2,e_3)}
+\boxed{E=\mathrm{Group}(e_1,e_2,e_3)}
 ```
 
 生成された $`E`$ も、次の段階以降の観察対象に追加します。
