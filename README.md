@@ -4,6 +4,10 @@
 
 いわもと　たいき　·　2026-12-24　·　研究ノート v1.0　·　未査読 / Not peer reviewed
 
+**[魔王 公式サイト / Maō](https://mao-iwamoto.muddybutterfly.chatgpt.site/) · [English](https://mao-iwamoto.muddybutterfly.chatgpt.site/en.html) · [リンク集 / All links](https://mao-iwamoto.muddybutterfly.chatgpt.site/links/)**
+
+[YouTube](https://www.youtube.com/channel/UCtaEkBC4RB4_O8sYhs13h-A/videos) · [note](https://note.com/akuukimar) · [Zenodo](https://zenodo.org/records/25584016) · [X (Twitter)](https://x.com/huwahuwapooti) · [Facebook](https://www.facebook.com/profile.php?id=61577407876712) · [Reddit](https://www.reddit.com/user/Away-Cheetah8338/) · [Preprints.org（サービストップ / platform home）](https://www.preprints.org/)
+
 [日本語全文・全5章](JA.md)　·　[Full text in English · 5 sections](EN.md)　·　[PDF · 日本語 pp. 1–5 / English pp. 6–10](Mao-Mukyuritsu-World-Contingency-v1.0.pdf)　·　[DOI](https://doi.org/10.5281/zenodo.25584016)
 
 [English introduction ↓](#english)　·　[日本語で試す](https://mcvutwhb.pagelet.host/)　·　[Try the thought experiment](https://mcvutwhb.pagelet.host/en.html)
